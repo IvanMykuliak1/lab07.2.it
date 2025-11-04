@@ -1,0 +1,3 @@
+﻿  PR07.2.cpp
+C:\Users\imyku\Desktop\Student\PR07.2\PR07.2\PR07.2.cpp(75,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  PR07.2.vcxproj -> C:\Users\imyku\Desktop\Student\PR07.2\x64\Debug\PR07.2.exe
